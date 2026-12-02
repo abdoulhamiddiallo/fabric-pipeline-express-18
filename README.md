@@ -216,12 +216,13 @@ Ce projet montre qu'un pipeline Fabric peut partir d'une vraie institution plut�
 
 ---
 
-<div align="center">
+## 👤 Auteur
 
-**Abdoul Hamid Diallo** · Microsoft Fabric Data Engineer
+**Abdoul Hamid Diallo** · Microsoft Data & AI Engineer
 
-DP-600 · DP-700 · PL-300 · AI-102 · DP-100 · AI-900 · DP-900
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdoul%20Hamid%20Diallo-0A66C2?style=flat-square)](https://www.linkedin.com/in/abdoul-hamid-diallo-fabric-data-engineer/)
+[![GitHub](https://img.shields.io/badge/GitHub-abdoulhamiddiallo-181717?style=flat-square&logo=github)](https://github.com/abdoulhamiddiallo)
+
+**Certifications Microsoft :** AI-102 Azure AI Engineer Associate · DP-100 Azure Data Scientist Associate · DP-600 Fabric Analytics Engineer Associate · DP-700 Fabric Data Engineer Associate · PL-300 Power BI Data Analyst Associate · AI-900 Azure AI Fundamentals · DP-900 Azure Data Fundamentals
 
 <sub>Source des données : Banque centrale européenne, ECB Data Portal (data-api.ecb.europa.eu), données consultées le 2 décembre 2026.</sub>
-
-</div>
