@@ -1,0 +1,29 @@
+Express 18 · PL_Francfort · toutes les valeurs à coller
+=========================================================
+
+[Paramètre paniers] (type Array, valeur par défaut, sur une seule ligne)
+[{"table":"taux_bce","path":"FM/D.U2.EUR.4F.KR.DFR+MRR_FR+MLFR.LEV"},{"table":"estr","path":"EST/B.EU000A2X2A25.WT"},{"table":"change","path":"EXR/D.USD+GBP+JPY+CHF+CNY.EUR.SP00.A"},{"table":"courbe","path":"YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y+SR_10Y"}]
+
+[Connexion HTTP] URL de base
+https://data-api.ecb.europa.eu/service/data/
+
+[ForEach] Éléments
+@pipeline().parameters.paniers
+
+[Copy] URL relative
+@concat(item().path, '?format=csvdata&detail=dataonly&startPeriod=', pipeline().libraryVariables.since)
+
+[Copy] Nom de la table de destination
+@item().table
+
+[Script] Rate desk
+(collez le contenu de rate_desk.sql)
+
+[Teams] Titre
+Salle des taux
+
+[Teams] Message
+@{pipeline().libraryVariables.desk} · @{activity('Rate desk').output.resultSets[0].rows[0].msg}
+
+[Plan B, sans bibliothèque de variables] URL relative
+@concat(item().path, '?format=csvdata&detail=dataonly&startPeriod=', pipeline().parameters.since)
